@@ -1,0 +1,65 @@
+## [[Auth]]
+* [auth.listBackends](Auth#listbackendscallback)
+* [auth.enableBackend](Auth#enablebackendmountpoint-options-callback)
+* [auth.disableBackend](Auth#disablebackendmountpoint-callback)
+* [auth.listPolicies](Auth#listpoliciescallback)
+* [auth.addPolicy](Auth#addpolicyname-rules-callback)
+* [auth.updatePolicy](Auth#updatepolicyname-rules-callback)
+* [auth.deletePolicy](Auth#deletepolicyname-callback)
+
+## [Auth Backends](Auth#Backends)
+
+### [auth.appID](Auth#authappid)
+* [auth.appId](Auth#appidappid-userid-callback)
+
+### [auth.github](Auth#authgithub)
+* [auth.github.login](Auth#githublogintoken-callback)
+* [auth.github.setOrganisation](Auth#githubsetorganisationorganisation-callback)
+* [auth.github.mapTeam](Auth#githubmapteamteam-role-callback)
+
+### [auth.ldap](Auth#authldap)
+* [auth.ldap](Auth#ldapusername-password-callback)
+
+### [auth.token](Auth#authtoken)
+* [auth.token.create](Auth#tokencreateoptions-callback)
+* [auth.token.lookup](Auth#tokenlookuptoken-callback)
+* [auth.token.lookupSelf](Auth#tokenlookupselfcallback)
+* [auth.token.revoke](Auth#tokenrevoketoken-callback)
+* [auth.token.revokeSelf](Auth#tokenrevokeselfcallback)
+* [auth.token.revokeOrphan](Auth#tokenrevokeorphantoken-callback)
+* [auth.token.revokePrefix](Auth#tokenrevokeprefixpath-callback)
+* [auth.token.renew](Auth#tokenrenewtoken-options-callback)
+
+### [auth.userpass](Auth#authuserpass)
+* [auth.userpass](Auth#userpassusername-password-callback)
+
+## [[Debug]]
+* [debug.readRaw](Debug#readrawpath-callback)
+* [debug.updateRaw](Debug#updaterawpath-value-callback)
+* [debug.deleteRaw](Debug#deleterawpath-callback)
+* [debug.healthcheck](Debug#healthcheckcallback-standbyok)
+
+## [[HA]]
+* [ha.getLeader](HA#getleadercallback)
+
+## [[Init]]
+* [init.initialized](Init#initializedcallback)
+* [init.initialize](Init#initializeoptions-callback)
+* [init.getGenerateRootAttempt](Init#getgeneraterootattemptcallback)
+* [init.startGenerateRootAttempt](Init#startgeneraterootattemptoptions-callback)
+* [init.cancelGenerateRootAttempt](Init#cancelgeneraterootattemptcallback)
+* [init.updateGenerateRootAttempt](Init#updategeneraterootattemptoptions-callback)
+
+## [[Key]]
+* [key.status](Key#keystatuscallback)
+* [rekey.status](Key#rekeystatuscallback)
+* [rekey.start](Key#rekeystartoptions-callback)
+* [rekey.cancel](Key#rekeycancelcallback)
+* [rekey.update](Key#rekeyupdatekey-callback)
+* [rekey.rotate](Key#rekeyrotatecallback)
+
+## [[Leases]]
+* [leases.renew](Leases#renewid-options-callback)
+* [leases.revoke](Leases#revokeid-callback)
+* [leases.revokeSelf](Leases#revokeselfcallback)
+* [leases.revokePrefix](Leases#revokeprefixprefix-callback)
